@@ -1,0 +1,4 @@
+# Python 3.11+ standard library only: no pip dependencies on macOS/Linux.
+# Windows may lack the IANA timezone database. If ZoneInfoNotFoundError occurs,
+# install the optional database explicitly: py -3 -m pip install tzdata
+# Optional external AI uses the standard-library HTTP client; no SDK is needed.

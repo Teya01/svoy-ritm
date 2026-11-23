@@ -1,0 +1,29 @@
+# Personal runtime state, exports and credentials
+var/
+backups/
+*.sqlite
+*.sqlite3
+*.sqlite3-*
+*.db
+.env
+.env.*
+!.env.example
+*credentials*.json
+*secret*.json
+svoy-ritm-backup*.json
+svoy-ritm-state*.json
+
+# Reproducible build output and runtime caches
+dist/
+node_modules/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+coverage/
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
